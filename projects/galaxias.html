@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Caso de estudio del sistema de rutas intergalácticas desarrollado en C++ por Yohan Morera y su equipo.">
+  <title>Sistema de galaxias | Yohan Morera</title>
+  <link rel="icon" type="image/png" href="../assets/images/brand/logo-ymr-v2.png"><link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/site-config.js" defer></script><script src="../assets/js/layout.js" defer></script><script src="../assets/js/main.js" defer></script>
+</head>
+<body class="page-project page-computacion" data-page="computacion" data-root="..">
+  <site-loader></site-loader><site-header></site-header>
+  <main id="contenido">
+    <section class="subhero"><div class="container"><div class="reveal">
+      <p class="eyebrow" data-es="Proyecto académico · C++ · 2026" data-en="Academic project · C++ · 2026">Proyecto académico · C++ · 2026</p>
+      <h1 data-es="Sistema de rutas intergalácticas" data-en="Intergalactic route system">Sistema de rutas intergalácticas</h1>
+      <p class="subhero-lead" data-es="Aplicación de consola que modela galaxias y rutas como un grafo dinámico, consume datos JSON desde una API y calcula conexiones con Dijkstra y Kruskal modificado." data-en="Console application that models galaxies and routes as a dynamic graph, consumes JSON data from an API, and calculates connections with Dijkstra and modified Kruskal.">Aplicación de consola que modela galaxias y rutas como un grafo dinámico, consume datos JSON desde una API y calcula conexiones con Dijkstra y Kruskal modificado.</p>
+      <div class="project-hero-meta"><span><strong data-es="Curso:" data-en="Course:">Curso:</strong> <span data-es="Estructuras de Datos" data-en="Data Structures">Estructuras de Datos</span></span><span><strong data-es="Modalidad:" data-en="Format:">Modalidad:</strong> <span data-es="Equipo de tres personas" data-en="Three-person team">Equipo de tres personas</span></span><span><strong data-es="Estado:" data-en="Status:">Estado:</strong> <span data-es="Repositorio público" data-en="Public repository">Repositorio público</span></span></div>
+    </div></div></section>
+
+    <section class="section"><div class="container project-layout">
+      <article class="detail-panel reveal">
+        <p class="eyebrow" data-es="Problema" data-en="Problem">Problema</p>
+        <h2 data-es="Administrar una red espacial alimentada por datos externos" data-en="Managing a spatial network powered by external data">Administrar una red espacial alimentada por datos externos</h2>
+        <p data-es="El sistema representa galaxias como vértices y rutas como aristas con costo. También administra naves e historial de viajes, conserva la relación entre las entidades mediante punteros y evita duplicados o eliminaciones que rompan la integridad del grafo." data-en="The system represents galaxies as vertices and routes as weighted edges. It also manages ships and travel history, preserves entity relationships through pointers, and prevents duplicates or deletions that would break graph integrity.">El sistema representa galaxias como vértices y rutas como aristas con costo. También administra naves e historial de viajes, conserva la relación entre las entidades mediante punteros y evita duplicados o eliminaciones que rompan la integridad del grafo.</p>
+
+        <h2 data-es="Componentes principales" data-en="Main components">Componentes principales</h2>
+        <ul class="feature-list">
+          <li data-es="Listas enlazadas de galaxias, rutas, naves y viajes, con sublistas de adyacencia." data-en="Linked lists of galaxies, routes, ships, and trips, with adjacency sublists.">Listas enlazadas de galaxias, rutas, naves y viajes, con sublistas de adyacencia.</li>
+          <li data-es="Consumo de endpoints HTTP/HTTPS con libcurl e interpretación flexible de JSON con json.hpp." data-en="HTTP/HTTPS endpoint consumption with libcurl and flexible JSON parsing with json.hpp.">Consumo de endpoints HTTP/HTTPS con libcurl e interpretación flexible de JSON con json.hpp.</li>
+          <li data-es="Dijkstra para encontrar el camino de menor costo y reconstruir el recorrido." data-en="Dijkstra for finding and reconstructing the lowest-cost path.">Dijkstra para encontrar el camino de menor costo y reconstruir el recorrido.</li>
+          <li data-es="Kruskal modificado para construir una red sin ciclos a partir del orden aleatorio entregado por la API." data-en="Modified Kruskal for building an acyclic network from the randomized order supplied by the API.">Kruskal modificado para construir una red sin ciclos a partir del orden aleatorio entregado por la API.</li>
+          <li data-es="Persistencia de respaldo y reportes mediante archivos TXT y una copia de la respuesta JSON." data-en="Backup persistence and reporting through TXT files and a copy of the JSON response.">Persistencia de respaldo y reportes mediante archivos TXT y una copia de la respuesta JSON.</li>
+        </ul>
+
+        <h2 data-es="Mi participación" data-en="My contribution">Mi participación</h2>
+        <p data-es="Implementé la visualización y validación de galaxias; las estructuras Ruta y Arco; la reconstrucción de caminos mínimos; los conjuntos auxiliares y la versión completa de Kruskal; la conexión con libcurl; la lectura de JSON y la carga de entidades desde la API. También participé en la documentación y corrección final de comentarios." data-en="I implemented galaxy display and validation; the Route and Edge structures; shortest-path reconstruction; auxiliary sets and the complete Kruskal implementation; the libcurl connection; JSON parsing; and entity loading from the API. I also contributed to the documentation and final comment cleanup.">Implementé la visualización y validación de galaxias; las estructuras Ruta y Arco; la reconstrucción de caminos mínimos; los conjuntos auxiliares y la versión completa de Kruskal; la conexión con libcurl; la lectura de JSON y la carga de entidades desde la API. También participé en la documentación y corrección final de comentarios.</p>
+
+        <h2 data-es="Resultado" data-en="Outcome">Resultado</h2>
+        <p data-es="La versión final integra carga automática, operaciones CRUD, consultas del grafo, historial, reportes y respaldo local. Se mantuvo como aplicación de consola para concentrar el alcance en estructuras dinámicas, algoritmos, archivos y servicios externos." data-en="The final version integrates automatic loading, CRUD operations, graph queries, travel history, reports, and local backups. It remained a console application to keep the scope focused on dynamic structures, algorithms, files, and external services.">La versión final integra carga automática, operaciones CRUD, consultas del grafo, historial, reportes y respaldo local. Se mantuvo como aplicación de consola para concentrar el alcance en estructuras dinámicas, algoritmos, archivos y servicios externos.</p>
+      </article>
+
+      <aside class="project-sidebar reveal delay-1">
+        <div class="content-card"><span class="card-kicker" data-es="Tecnologías" data-en="Technologies">Tecnologías</span><ul class="tag-list"><li class="tag">C++17</li><li class="tag">libcurl</li><li class="tag">JSON</li><li class="tag">Dijkstra</li><li class="tag">Kruskal</li><li class="tag">TXT</li></ul></div>
+        <div class="content-card"><h3 data-es="Código fuente" data-en="Source code">Código fuente</h3><p data-es="El repositorio del equipo contiene el programa principal y sus dependencias de cabecera." data-en="The team repository contains the main application and its header dependencies.">El repositorio del equipo contiene el programa principal y sus dependencias de cabecera.</p><a class="button button--secondary" href="https://github.com/Josue507Julio/Proyecto-2-Estructuras-Grafos___Archivos___API" target="_blank" rel="noopener" data-es="Ver repositorio" data-en="View repository">Ver repositorio</a></div>
+        <a class="button button--quiet" href="../computacion.html#proyectos" data-es="← Volver a proyectos" data-en="← Back to projects">← Volver a proyectos</a>
+      </aside>
+    </div></section>
+  </main>
+  <site-footer></site-footer>
+</body>
+</html>

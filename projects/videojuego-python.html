@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Caso de estudio de Escapa del laberinto, videojuego desarrollado con Python y Pygame por Yohan Morera y su compañero.">
+  <title>Escapa del laberinto | Yohan Morera</title>
+  <link rel="icon" type="image/png" href="../assets/images/brand/logo-ymr-v2.png"><link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/site-config.js" defer></script><script src="../assets/js/layout.js" defer></script><script src="../assets/js/main.js" defer></script>
+</head>
+<body class="page-project page-computacion" data-page="computacion" data-root="..">
+  <site-loader></site-loader><site-header></site-header>
+  <main id="contenido">
+    <section class="subhero"><div class="container"><div class="reveal">
+      <p class="eyebrow" data-es="Proyecto académico · Python · 2025" data-en="Academic project · Python · 2025">Proyecto académico · Python · 2025</p>
+      <h1 data-es="Escapa del laberinto" data-en="Escape the maze">Escapa del laberinto</h1>
+      <p class="subhero-lead" data-es="Videojuego en Pygame con mapas dinámicos, dos modos de juego y agentes que usan búsqueda en amplitud para perseguir o evitar al jugador." data-en="Pygame video game with dynamic maps, two game modes, and agents that use breadth-first search to chase or avoid the player.">Videojuego en Pygame con mapas dinámicos, dos modos de juego y agentes que usan búsqueda en amplitud para perseguir o evitar al jugador.</p>
+      <div class="project-hero-meta"><span><strong data-es="Curso:" data-en="Course:">Curso:</strong> <span data-es="Introducción a la Programación" data-en="Introduction to Programming">Introducción a la Programación</span></span><span><strong data-es="Modalidad:" data-en="Format:">Modalidad:</strong> <span data-es="Equipo de dos personas" data-en="Two-person team">Equipo de dos personas</span></span><span><strong data-es="Extensión:" data-en="Scale:">Extensión:</strong> 1.475 <span data-es="líneas de Python" data-en="lines of Python">líneas de Python</span></span></div>
+    </div></div></section>
+
+    <section class="section"><div class="container project-layout">
+      <article class="detail-panel reveal">
+        <p class="eyebrow" data-es="Concepto" data-en="Concept">Concepto</p>
+        <h2 data-es="Perseguir o escapar dentro de un mapa diferente" data-en="Chase or escape through a different map">Perseguir o escapar dentro de un mapa diferente</h2>
+        <p data-es="El terreno se representa mediante una matriz cuyos valores producen caminos, muros, lianas, túneles y salidas. Cada partida construye un mapa nuevo y separa las reglas de movimiento para el jugador y los enemigos." data-en="The terrain is represented by a matrix whose values create paths, walls, vines, tunnels, and exits. Each session builds a new map and separates movement rules for the player and the enemies.">El terreno se representa mediante una matriz cuyos valores producen caminos, muros, lianas, túneles y salidas. Cada partida construye un mapa nuevo y separa las reglas de movimiento para el jugador y los enemigos.</p>
+
+        <h2 data-es="Dos modos de juego" data-en="Two game modes">Dos modos de juego</h2>
+        <ul class="feature-list">
+          <li data-es="Escapa: el jugador debe encontrar la salida mientras los cazadores lo persiguen." data-en="Escape: the player must reach an exit while hunters chase them.">Escapa: el jugador debe encontrar la salida mientras los cazadores lo persiguen.</li>
+          <li data-es="Cazador: el objetivo se invierte y el jugador debe alcanzar enemigos que buscan las salidas." data-en="Hunter: the objective is reversed and the player must catch enemies trying to reach an exit.">Cazador: el objetivo se invierte y el jugador debe alcanzar enemigos que buscan las salidas.</li>
+          <li data-es="Los recorridos de los enemigos se calculan con variantes de BFS adaptadas a cada modo." data-en="Enemy routes are calculated with BFS variants adapted to each mode.">Los recorridos de los enemigos se calculan con variantes de BFS adaptadas a cada modo.</li>
+        </ul>
+
+        <h2 data-es="Sistemas implementados" data-en="Implemented systems">Sistemas implementados</h2>
+        <ul class="feature-list">
+          <li data-es="Energía para correr, trampas con enfriamiento y reaparición de enemigos." data-en="Running energy, traps with cooldowns, and enemy respawning.">Energía para correr, trampas con enfriamiento y reaparición de enemigos.</li>
+          <li data-es="Registro del jugador y tablas Top 5 separadas por modo." data-en="Player registration and separate Top 5 scoreboards for each mode.">Registro del jugador y tablas Top 5 separadas por modo.</li>
+          <li data-es="Configuración de sprites, música, dificultad y duración de la partida." data-en="Sprite, music, difficulty, and match-duration settings.">Configuración de sprites, música, dificultad y duración de la partida.</li>
+          <li data-es="Estados de menú, selección, ajustes, juego y pantalla final." data-en="Menu, selection, settings, gameplay, and results states.">Estados de menú, selección, ajustes, juego y pantalla final.</li>
+        </ul>
+
+        <h2 data-es="Lo que aprendí" data-en="What I learned">Lo que aprendí</h2>
+        <p data-es="El proyecto permitió conectar programación orientada a objetos, matrices, eventos en tiempo real y búsqueda de rutas. También hizo evidente la importancia de separar los estados de la interfaz y probar interacciones que ocurren de forma simultánea." data-en="The project connected object-oriented programming, matrices, real-time events, and pathfinding. It also highlighted the importance of separating interface states and testing interactions that happen simultaneously.">El proyecto permitió conectar programación orientada a objetos, matrices, eventos en tiempo real y búsqueda de rutas. También hizo evidente la importancia de separar los estados de la interfaz y probar interacciones que ocurren de forma simultánea.</p>
+
+      </article>
+
+      <aside class="project-sidebar reveal delay-1">
+        <div class="content-card"><span class="card-kicker" data-es="Tecnologías" data-en="Technologies">Tecnologías</span><ul class="tag-list"><li class="tag">Python</li><li class="tag">Pygame</li><li class="tag">BFS</li><li class="tag">JSON</li><li class="tag" data-es="Matrices" data-en="Matrices">Matrices</li></ul></div>
+        <div class="content-card"><h3 data-es="Alcance" data-en="Scope">Alcance</h3><p data-es="Proyecto de 1 475 líneas desarrollado por un equipo de dos personas durante el curso de Introducción a la Programación." data-en="A 1,475-line project developed by a two-person team during the Introduction to Programming course.">Proyecto de 1 475 líneas desarrollado por un equipo de dos personas durante el curso de Introducción a la Programación.</p></div>
+        <a class="button button--quiet" href="../computacion.html#proyectos" data-es="← Volver a proyectos" data-en="← Back to projects">← Volver a proyectos</a>
+      </aside>
+    </div></section>
+  </main>
+  <site-footer></site-footer>
+</body>
+</html>

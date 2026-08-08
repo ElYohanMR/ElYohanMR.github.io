@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Caso de estudio de FerreJava, sistema de gestión de ferretería desarrollado en Java por Yohan Morera y su equipo.">
+  <title>FerreJava | Yohan Morera</title>
+  <link rel="icon" type="image/png" href="../assets/images/brand/logo-ymr-v2.png"><link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/site-config.js" defer></script><script src="../assets/js/layout.js" defer></script><script src="../assets/js/main.js" defer></script>
+</head>
+<body class="page-project page-computacion" data-page="computacion" data-root="..">
+  <site-loader></site-loader><site-header></site-header>
+  <main id="contenido">
+    <section class="subhero"><div class="container"><div class="reveal">
+      <p class="eyebrow" data-es="Proyecto académico · Java · 2026" data-en="Academic project · Java · 2026">Proyecto académico · Java · 2026</p>
+      <h1>FerreJava</h1>
+      <p class="subhero-lead" data-es="Sistema de gestión para una ferretería, desarrollado con programación orientada a objetos, Java Swing y una interfaz diferenciada por roles." data-en="Hardware-store management system built with object-oriented programming, Java Swing, and a role-specific interface.">Sistema de gestión para una ferretería, desarrollado con programación orientada a objetos, Java Swing y una interfaz diferenciada por roles.</p>
+      <div class="project-hero-meta"><span><strong data-es="Curso:" data-en="Course:">Curso:</strong> <span data-es="Programación Orientada a Objetos" data-en="Object-Oriented Programming">Programación Orientada a Objetos</span></span><span><strong data-es="Modalidad:" data-en="Format:">Modalidad:</strong> <span data-es="Equipo de tres personas" data-en="Three-person team">Equipo de tres personas</span></span><span><strong data-es="Entorno:" data-en="Environment:">Entorno:</strong> NetBeans + Maven</span></div>
+    </div></div></section>
+
+    <section class="section"><div class="container project-layout">
+      <article class="detail-panel reveal">
+        <p class="eyebrow" data-es="Problema" data-en="Problem">Problema</p>
+        <h2 data-es="Automatizar el ciclo de una venta" data-en="Automating the sales cycle">Automatizar el ciclo de una venta</h2>
+        <p data-es="FerreJava modela las operaciones de una ferretería que necesita controlar personal, clientes, inventario, cotizaciones, ventas, facturas y entregas. El reto consistió en representar esas responsabilidades mediante clases relacionadas y ofrecer a cada tipo de usuario únicamente las funciones que le corresponden." data-en="FerreJava models the operations of a hardware store that needs to manage staff, customers, inventory, quotes, sales, invoices, and deliveries. The challenge was to represent those responsibilities through related classes while showing each user role only the functions it needs.">FerreJava modela las operaciones de una ferretería que necesita controlar personal, clientes, inventario, cotizaciones, ventas, facturas y entregas. El reto consistió en representar esas responsabilidades mediante clases relacionadas y ofrecer a cada tipo de usuario únicamente las funciones que le corresponden.</p>
+
+        <h2 data-es="Funciones implementadas" data-en="Implemented features">Funciones implementadas</h2>
+        <ul class="feature-list">
+          <li data-es="Inicio de sesión y menús separados para administración, ventas y bodega." data-en="Login and separate menus for administration, sales, and warehouse roles.">Inicio de sesión y menús separados para administración, ventas y bodega.</li>
+          <li data-es="Gestión de personal, clientes e inventario con validaciones de datos." data-en="Staff, customer, and inventory management with data validation.">Gestión de personal, clientes e inventario con validaciones de datos.</li>
+          <li data-es="Ventas pagadas y cotizaciones con cálculo de subtotal, IVA y total." data-en="Paid sales and quotes with subtotal, tax, and total calculations.">Ventas pagadas y cotizaciones con cálculo de subtotal, IVA y total.</li>
+          <li data-es="Control de existencias que impide cantidades negativas o ventas sin inventario suficiente." data-en="Stock control that prevents negative quantities or sales with insufficient inventory.">Control de existencias que impide cantidades negativas o ventas sin inventario suficiente.</li>
+          <li data-es="Historial, reportes por rango de fechas y registro de entregas." data-en="History, date-range reports, and delivery tracking.">Historial, reportes por rango de fechas y registro de entregas.</li>
+          <li data-es="Generación de facturas en PDF mediante iText." data-en="PDF invoice generation through iText.">Generación de facturas en PDF mediante iText.</li>
+        </ul>
+
+        <h2 data-es="Diseño técnico" data-en="Technical design">Diseño técnico</h2>
+        <p data-es="El proyecto separa modelo, servicio, interfaz y excepciones personalizadas. Utiliza herencia para los distintos tipos de personal, colecciones como ArrayList y HashMap, formularios Swing creados en NetBeans y una capa de servicio central para validar y coordinar las operaciones." data-en="The project separates the model, service layer, interface, and custom exceptions. It uses inheritance for staff roles, collections such as ArrayList and HashMap, Swing forms built in NetBeans, and a central service layer that validates and coordinates operations.">El proyecto separa modelo, servicio, interfaz y excepciones personalizadas. Utiliza herencia para los distintos tipos de personal, colecciones como ArrayList y HashMap, formularios Swing creados en NetBeans y una capa de servicio central para validar y coordinar las operaciones.</p>
+
+        <h2 data-es="Lo que aprendí" data-en="What I learned">Lo que aprendí</h2>
+        <p data-es="Este trabajo reforzó cómo convertir requisitos extensos en clases con responsabilidades claras, conectar una interfaz con la lógica de negocio y anticipar escenarios fallidos sin dejar el sistema en un estado inconsistente." data-en="This work reinforced how to translate extensive requirements into classes with clear responsibilities, connect a user interface to business logic, and anticipate failure scenarios without leaving the system in an inconsistent state.">Este trabajo reforzó cómo convertir requisitos extensos en clases con responsabilidades claras, conectar una interfaz con la lógica de negocio y anticipar escenarios fallidos sin dejar el sistema en un estado inconsistente.</p>
+
+      </article>
+
+      <aside class="project-sidebar reveal delay-1">
+        <div class="content-card"><span class="card-kicker" data-es="Tecnologías" data-en="Technologies">Tecnologías</span><ul class="tag-list"><li class="tag">Java</li><li class="tag">Swing</li><li class="tag">NetBeans</li><li class="tag">Maven</li><li class="tag">iText</li><li class="tag">UML</li></ul></div>
+        <div class="content-card"><h3 data-es="Alcance" data-en="Scope">Alcance</h3><p data-es="Proyecto grupal del primer semestre de 2026, con interfaz de escritorio y documentación UML." data-en="Team project from the first semester of 2026, featuring a desktop interface and UML documentation.">Proyecto grupal del primer semestre de 2026, con interfaz de escritorio y documentación UML.</p></div>
+        <a class="button button--quiet" href="../computacion.html#proyectos" data-es="← Volver a proyectos" data-en="← Back to projects">← Volver a proyectos</a>
+      </aside>
+    </div></section>
+  </main>
+  <site-footer></site-footer>
+</body>
+</html>
